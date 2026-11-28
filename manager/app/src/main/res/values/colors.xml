@@ -3,4 +3,6 @@
     <color name="ic_launcher_background">#FFFFFFFF</color>
     <color name="ic_launcher_foreground">#FF1E110D</color>
     <color name="ic_splash_background">#FFF5F5F5</color>
+    <color name="akashsu_background">#FF0B1220</color>
+    <color name="akashsu_accent">#FF45E0B5</color>
 </resources>
