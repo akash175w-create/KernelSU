@@ -317,7 +317,7 @@ jobs:
             -A "$SIGN_KEY_ALIAS" \
             -P "$SIGN_KEYSTORE_PASSWORD" \
             -S "$SIGN_KEY_PASSWORD" \
-            --strip \\
+            --strip \
             -n RobloxManager
 
       - name: Upload build artifact
